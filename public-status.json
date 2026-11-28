@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T13:59:19.308829Z",
-  "next_due_at": "2026-11-27T14:01:35.057900Z",
+  "generated_at": "2026-11-28T13:14:44.266977Z",
+  "next_due_at": "2026-11-28T13:59:19.308829Z",
   "interval_days": 30,
   "complete_global_conditions": false,
   "legal_reviews_renewed": 0,
@@ -408,8 +408,8 @@
   ],
   "coverage": {
     "planned": 1332,
-    "captured": 959,
-    "unavailable": 373,
+    "captured": 967,
+    "unavailable": 365,
     "review_required": 328,
     "unreviewed_authority": 980
   }
