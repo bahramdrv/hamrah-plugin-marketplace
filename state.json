@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T13:14:44.266977Z",
-  "next_due_at": "2026-11-28T13:59:19.308829Z",
+  "generated_at": "2026-11-29T13:33:10.407592Z",
+  "next_due_at": "2026-11-30T13:33:10.407592Z",
   "sources": [
     {
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
@@ -15,11 +15,11 @@
       "legal_checked_on": [
         "2026-07-21"
       ],
-      "status": "unavailable",
+      "status": "captured",
       "final_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
-      "body_sha256": "d385af5e22b5bd52a25a5fc68a4197aa9fc32bc92ce84b216a69dfb4caa369bd",
+      "body_sha256": "753cce0c943d69f6f9c32e0ece148060a1cbeeb75d802a00df3a81244815bd3d",
       "content_type": "text/html",
-      "bytes": 74109,
+      "bytes": 74278,
       "condition_candidates": [
         {
           "heading": "Eligible categories",
@@ -57,12 +57,13 @@
         "https://www.adro.gov.ae/Visas/Types-of-Visas/Abu-Dhabi-Golden-Visa/Specialists",
         "https://www.tamm.abudhabi/journeys/obtain-a-golden-visa/"
       ],
-      "semantic_sha256": "54644b7107dc102fa550a2620a29a2525b530b423feb3c295db10c89880d9007",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "semantic_sha256": "c9581c81ec5156f0f2a430330acb35b22b62756790eba2c8883f50a9c2288a2f",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
-      "last_success_at": "2026-10-27T09:13:47.116395Z",
+      "last_success_at": "2026-11-29T13:33:10.407592Z",
       "review_reasons": [
+        "content_changed",
         "source_unavailable"
       ],
       "error": "TimeoutError"
@@ -138,7 +139,7 @@
         "https://u.ae/en/information-and-services/visa-and-emirates-id/faqs-about-visa-and-emirates-id"
       ],
       "semantic_sha256": "156d2554815f48d84240026cc27db26ce880a32d7d4c524ae633c6f46db107d0",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -159,9 +160,9 @@
       "legal_checked_on": [
         "2026-07-21"
       ],
-      "status": "unavailable",
+      "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -208,7 +209,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -227,7 +228,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -248,7 +249,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -267,7 +268,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -286,7 +287,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -305,7 +306,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -326,7 +327,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -345,7 +346,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -364,7 +365,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -467,7 +468,7 @@
         "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/eu-blue-card/en/types-of-immigration/temporary-residence/"
       ],
       "semantic_sha256": "92d2375c80011874d3b69304f9de9a56fd22a4c74810f17cfd1210126b999621",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -581,7 +582,7 @@
       ],
       "status": "http_error",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -724,7 +725,7 @@
       ],
       "status": "http_error",
       "http_status": 403,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -744,7 +745,7 @@
       ],
       "status": "http_error",
       "http_status": 403,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -1391,7 +1392,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -1410,7 +1411,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -1429,7 +1430,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -1448,7 +1449,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -1467,7 +1468,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -1675,7 +1676,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -1999,7 +2000,7 @@
       ],
       "status": "unavailable",
       "error": "RemoteDisconnected",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2072,7 +2073,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2090,7 +2091,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2109,7 +2110,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2128,7 +2129,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2147,7 +2148,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2167,7 +2168,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2230,7 +2231,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2248,7 +2249,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2560,7 +2561,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -2592,7 +2593,7 @@
         "https://www.gov.bw/vice-president-gaolathe-outlines-insurance-sectors-pivotal-role-botswanas-economic-transformation"
       ],
       "semantic_sha256": "e9237b2b99adb9dc01f1d4a7c0b0143f5bf026245f16a938f51e5146b45204b5",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -2627,7 +2628,7 @@
         "https://www.gov.bw/vice-president-gaolathe-outlines-insurance-sectors-pivotal-role-botswanas-economic-transformation"
       ],
       "semantic_sha256": "140e6dae8c41832576dc6ccab9bd6eb0d73b909933c682146da655ba77cbbd31",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -2748,7 +2749,7 @@
       ],
       "status": "http_error",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -3535,7 +3536,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -3554,7 +3555,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -3575,7 +3576,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -3623,7 +3624,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -3642,7 +3643,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4131,7 +4132,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4157,7 +4158,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "db491f9ae4401f57eccf43fac13fdef9b20924e9a97faa3555deee29610186dd",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -4451,7 +4452,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4470,7 +4471,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4489,7 +4490,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4764,7 +4765,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -4785,7 +4786,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -4805,7 +4806,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -4830,7 +4831,7 @@
       ],
       "status": "robots_unavailable",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4849,7 +4850,7 @@
       ],
       "status": "robots_unavailable",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -4872,7 +4873,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -4918,7 +4919,7 @@
       ],
       "status": "unavailable",
       "error": "unexpected_compression",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -5276,7 +5277,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -5325,7 +5326,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -5450,7 +5451,7 @@
         "2026-06-29"
       ],
       "status": "unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6028,7 +6029,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6048,7 +6049,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6068,7 +6069,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6088,7 +6089,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6108,7 +6109,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6128,7 +6129,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6558,7 +6559,7 @@
       ],
       "status": "http_error",
       "error": "gaierror",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6578,7 +6579,7 @@
       ],
       "status": "http_error",
       "error": "gaierror",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6598,7 +6599,7 @@
       ],
       "status": "http_error",
       "error": "gaierror",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6644,7 +6645,7 @@
       ],
       "status": "http_error",
       "error": "gaierror",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -6665,7 +6666,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -6685,7 +6686,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -6706,7 +6707,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -6727,7 +6728,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -6756,7 +6757,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "2110c351f1eb8a7e7d62513b201f414fc2595afaedbb41f8123392eeaa77dbf5",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -6779,7 +6780,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -6802,7 +6803,7 @@
         "2026-10-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -6855,7 +6856,7 @@
         "2026-06-22"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7653,7 +7654,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7672,7 +7673,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7691,7 +7692,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7741,7 +7742,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7759,7 +7760,7 @@
         "2026-07-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7777,7 +7778,7 @@
         "2026-05-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -7795,7 +7796,7 @@
         "2026-05-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -8562,7 +8563,7 @@
         "2026-05-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -8924,7 +8925,7 @@
       ],
       "status": "robots_unavailable",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -8944,7 +8945,7 @@
       ],
       "status": "robots_unavailable",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -9313,7 +9314,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9332,7 +9333,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9351,7 +9352,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9370,7 +9371,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9389,7 +9390,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9408,7 +9409,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9427,7 +9428,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9446,7 +9447,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9468,7 +9469,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9489,7 +9490,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9508,7 +9509,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9527,7 +9528,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -9864,7 +9865,7 @@
       ],
       "status": "unavailable",
       "error": "'ascii' codec can't encode character '\\xf8' in position 73: ordinal not in range(128)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -10224,7 +10225,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -10517,7 +10518,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -10548,7 +10549,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -10573,7 +10574,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11309,7 +11310,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Magyar%20K%C3%A1rtya/9.8._Appendix_to_an_application_for_a_residence_permit_-_Hungarian_Card.pdf"
       ],
       "semantic_sha256": "5f89e01f19d90d780fc3b02656c0810a9626e8da77a76ff27009ea036ba6a068",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11342,7 +11343,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Feh%C3%A9r%20k%C3%A1rtya/9.18._Appendix_to_an_application_for_a_residence_permit_-_White_Card.pdf"
       ],
       "semantic_sha256": "c157595c5941e8291c44a09ceb655676fed250e5c10e1ef1fca59dcc8db6c2d5",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11373,7 +11374,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/EU%20K%C3%A9k%20K%C3%A1rtya/9.9._Appendix_to_an_application_for_a_residence_permit_-_EU_Blue_Card.pdf"
       ],
       "semantic_sha256": "8fd5632440042fb8435a2cfad60aad368b6d13ce5ebb53b33d31ebba554ec4cc",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11405,7 +11406,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Vend%C3%A9gmunk%C3%A1s/9._Application_form_for_a_residence_permit.pdf"
       ],
       "semantic_sha256": "af6ad8d39a2aa48fcfde109659eca59399955520b8c175deaadeafd70675d80a",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11440,7 +11441,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Vend%C3%A9gbefektet%C5%91/9._Application_form_for_a_residence_permit.pdf"
       ],
       "semantic_sha256": "4f6d260b280fb9f07181b16ae6d4a17f1520e1dff5d2470125ab4b77192148cc",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11473,7 +11474,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Hallgat%C3%B3%2C%20tanul%C3%B3/9.13.%20Appendix%20to%20an%20application%20for%20a%20residence%20permit%20-%20Pursuing%20studies%20or%20student%20mobility.pdf"
       ],
       "semantic_sha256": "6633b68fb4705a6b313a8f80f60db8cfebfa1d06cd5a3e8045cd999d7a9398a4",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11508,7 +11509,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Csal%C3%A1di%20egy%C3%BCtt%C3%A9l%C3%A9s/9.23._Appendix_to_an_application_for_a_residence_permit_-_Family_reunification.pdf"
       ],
       "semantic_sha256": "10ac673b2e6d663fc9c647d99719a64091128b2c24ec596a348d97e2cb4835c6",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11541,7 +11542,7 @@
         "https://oif.gov.hu/storage/media/Formanyomtatv%C3%A1nyok/Szmtv%20angol/5.%20Application%20form%20for%20the%20substitution%20of%20a%20registration%20certificate%20a%20residence%20card%2C%20a%20permanent%20residence%20card%20for%20EEA%20nationals%2C%20a%20permanent%20residence%20card%20for%20third-country%20national%20family%20mem_ENG.pdf"
       ],
       "semantic_sha256": "583d3c0f74438e231d555c8634aa58823b6f5bdf7d3a18f04a272ab816fd1c8e",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -11564,7 +11565,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11583,7 +11584,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11603,7 +11604,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11622,7 +11623,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11641,7 +11642,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11660,7 +11661,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11679,7 +11680,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -11698,7 +11699,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -12123,7 +12124,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -12293,7 +12294,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -12427,7 +12428,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -12447,7 +12448,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -12467,7 +12468,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -12487,7 +12488,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -12982,7 +12983,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -13010,7 +13011,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -13352,7 +13353,7 @@
         "https://www.mlss.gov.jm/departments/family-services-unit/"
       ],
       "semantic_sha256": "2d9cbe8c0a68bcd061dd016cfb10e34c46ad88a41fe5d53bba00a745d0055a78",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -13554,7 +13555,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14109,7 +14110,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14128,7 +14129,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14458,7 +14459,7 @@
         "2026-09-11"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14476,7 +14477,7 @@
         "2026-09-10"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14578,7 +14579,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -14597,7 +14598,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -14616,7 +14617,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -14640,7 +14641,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -14659,7 +14660,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -14895,7 +14896,7 @@
       ],
       "status": "unavailable",
       "error": "unsupported_url",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14917,7 +14918,7 @@
       ],
       "status": "unavailable",
       "error": "unsupported_url",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14936,7 +14937,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14955,7 +14956,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -14974,7 +14975,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -15122,7 +15123,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "review_reasons": [
@@ -15164,7 +15165,7 @@
         "https://www.govt.lc/non-residents-visitors"
       ],
       "semantic_sha256": "2d600b00ffe3fd1ef0720af2e2daf2b3aa8e3fc86e04ccdc9f5a7b4c4dc5155e",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -15385,7 +15386,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -15403,7 +15404,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -15421,7 +15422,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -15439,7 +15440,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -15457,7 +15458,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -15993,7 +15994,7 @@
       ],
       "status": "robots_disallowed",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -16016,7 +16017,7 @@
       ],
       "status": "robots_disallowed",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -16161,7 +16162,7 @@
         "2026-05-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -16179,7 +16180,7 @@
         "2026-05-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -16196,11 +16197,11 @@
       "legal_checked_on": [
         "2026-06-01"
       ],
-      "status": "unavailable",
+      "status": "captured",
       "final_url": "https://residency.mu/work/professional-employed-in-mauritius-by-a-multinational-or-a-local-company/",
-      "body_sha256": "89b1e796a5e8b4df3982f44005c9a40915f73921b3e1f71bb2d2f95a9598c3bc",
+      "body_sha256": "821af17590ffe7ee71cdcf3fc080aa43246989a3299aa59610a7cdda09bc1ee7",
       "content_type": "text/html",
-      "bytes": 299296,
+      "bytes": 318987,
       "condition_candidates": [
         {
           "heading": "Renewing criteria",
@@ -16243,10 +16244,10 @@
         "https://residency.mu/wp-content/uploads/2024/06/Charter-for-foreign-residents.pdf"
       ],
       "semantic_sha256": "0908e596d8fcf332b48e740a90caad11d994a72c00f9d118ea0d7e39786d0233",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
-      "last_success_at": "2026-10-27T09:13:47.116395Z",
+      "last_success_at": "2026-11-29T13:33:10.407592Z",
       "review_reasons": [
         "source_unavailable"
       ],
@@ -16266,7 +16267,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -16502,7 +16503,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -16610,7 +16611,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -16640,7 +16641,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "79d5a145d900cfd75aeb39ad0f3dc9ddb94a68ea42b837c0c8eb034c295987b1",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -16672,7 +16673,7 @@
         "https://digitalnomads-api.gov.me/media/files/1692598628-obrazac-dozvole.doc"
       ],
       "semantic_sha256": "e78f9364fef3701d37070bdcbf183d66a116e949f382ab1b5a4a7c3c795e7b07",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -17837,7 +17838,7 @@
       "discovery_links": [],
       "semantic_sha256": "5778192ff7d8840ddedd6d04c41ab2f73099979b11e88f9251ca09f5ccd77c77",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -17867,7 +17868,7 @@
       "discovery_links": [],
       "semantic_sha256": "7896cc82f7b4379bdf3edef36b5683eec24d00c4d00c24155c860d4df23aef14",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -17897,7 +17898,7 @@
       "discovery_links": [],
       "semantic_sha256": "a587fa6fec7c10b8e1269345672f242abcdf486fffdf4793dfe355e2615b8be1",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -17927,7 +17928,7 @@
       "discovery_links": [],
       "semantic_sha256": "c7e2b4a177dbb10ad67812088e2562b43f1b960d44d16811be0b8ebcd6faa0bb",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -17957,7 +17958,7 @@
       "discovery_links": [],
       "semantic_sha256": "5d429fcdac13d8a4e01a63a6cdcb596dbb3155c4fc93d522495026f13dfdfe77",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -18046,7 +18047,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "66a6f74888d1cb4a7f4c4bc6f5393cc65f0a1525248a9c9ace8daf17b6330ab6",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -19381,7 +19382,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -19402,7 +19403,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19420,7 +19421,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19438,7 +19439,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19456,7 +19457,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -19478,7 +19479,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19497,7 +19498,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19516,7 +19517,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19535,7 +19536,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19556,8 +19557,8 @@
         "2026-06-01"
       ],
       "status": "unavailable",
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "error": "TimeoutError",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19641,7 +19642,7 @@
       ],
       "discovery_links": [],
       "semantic_sha256": "b2838966ce8061d3776eba42714153d3f4759c934108b754547d69d14999a6ac",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -19748,7 +19749,7 @@
       ],
       "status": "unavailable",
       "error": "response_too_large",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19826,7 +19827,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19845,7 +19846,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -19869,7 +19870,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20287,7 +20288,7 @@
         "2026-06-22"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20306,7 +20307,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20327,7 +20328,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20346,7 +20347,7 @@
       ],
       "status": "http_error",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -20439,7 +20440,7 @@
         "https://www.twitter.com/officialbureauofimmigration"
       ],
       "semantic_sha256": "ec7e62c310998ea8a074a8e2f212f362edeb90d603064a74525775bc25bd4196",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -20480,7 +20481,7 @@
         "https://www.twitter.com/officialbureauofimmigration"
       ],
       "semantic_sha256": "a6303dafe7f44be09fb6f120634f499ddfc59b06b5f3b13955d1ef9acf4fe0e4",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -20554,7 +20555,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20587,7 +20588,7 @@
         "https://www.twitter.com/officialbureauofimmigration"
       ],
       "semantic_sha256": "07840b9c9613361608bccdade3dca87fa5a5e08d8d2f3b822e044fcba55e6d42",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -20662,7 +20663,7 @@
         "https://www.twitter.com/officialbureauofimmigration"
       ],
       "semantic_sha256": "0edf2f43c83722bf1b6452acdcc949204274de08b424a8f2f21c524e9bdddc02",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -20700,7 +20701,7 @@
         "https://www.twitter.com/officialbureauofimmigration"
       ],
       "semantic_sha256": "b13983475b42e9229b989835514f79cd1f185200fafd7b4413fcfeb4ac68ce31",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -20723,7 +20724,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20745,7 +20746,7 @@
       ],
       "status": "unavailable",
       "error": "unsupported_document",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20764,7 +20765,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -20783,7 +20784,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21164,7 +21165,7 @@
         "2026-06-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21182,7 +21183,7 @@
         "2026-06-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21200,7 +21201,7 @@
         "2026-06-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21218,7 +21219,7 @@
         "2026-06-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21236,7 +21237,7 @@
         "2026-06-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21254,7 +21255,7 @@
         "2026-06-27"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21273,7 +21274,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -21293,7 +21294,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -21313,7 +21314,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -21333,7 +21334,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -21402,7 +21403,7 @@
       ],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -21562,7 +21563,7 @@
       ],
       "status": "unavailable",
       "error": "SSLError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21581,7 +21582,7 @@
       ],
       "status": "unavailable",
       "error": "SSLError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21600,7 +21601,7 @@
       ],
       "status": "unavailable",
       "error": "SSLError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -21979,7 +21980,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "afeca7bada33205ebb837956368214bc53d73c687cf404c9947de88f2000e2a9",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22010,7 +22011,7 @@
         "https://irembo.gov.rw/user/citizen/service/dgie/request_a_visa"
       ],
       "semantic_sha256": "5cc6197cd5a3d91b6d30d3f167c8d686039ca1dc8f5ab1f3cd3ee20bb2f907e0",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22039,7 +22040,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "504569ea8630d8d62097dd01fa19b4a88338c90e3263cdd2660ef1804462b870",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22068,7 +22069,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "3cc5c0393b464662e8a4fbb402445dcf82c8c3775a669a1afb1a91bf01b82cf3",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22097,7 +22098,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "f83f4ee0568ea4c5fda9778d79728af6fb9e06a3e86c96cf66ae834bd6bd090b",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22128,7 +22129,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "ddc49faa3e45310f7c69347fcbc1769e3f2a76032158dae096a233cbf4c7a960",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22485,7 +22486,7 @@
       ],
       "status": "unavailable",
       "error": "robots_disallowed",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -22570,7 +22571,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "336e44e3a51f9f87f94e355170793e083a6743e7aef380c5448dc3060d05590a",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -22876,7 +22877,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -22930,7 +22931,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -22995,7 +22996,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -23455,13 +23456,21 @@
       "legal_checked_on": [
         "2026-06-27"
       ],
-      "status": "http_error",
+      "status": "captured",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
-      "http_status": 404
+      "http_status": 404,
+      "final_url": "https://gov.sr/ministeries/ministerie-van-justitie-en-politie/verblijfsvergunningen/",
+      "body_sha256": "1a6ec9f483431b5ea0730939d7e16ebdf6234bb8af53b1904378712b2a926360",
+      "content_type": "text/html",
+      "bytes": 332,
+      "condition_candidates": [],
+      "discovery_links": [],
+      "semantic_sha256": "f7d82667e9d021e6e487719a701d0b3803ef5a25b1e17b3f94ac3607fc317787",
+      "last_success_at": "2026-11-29T13:33:10.407592Z"
     },
     {
       "url": "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/personen-van-surinaamse-afkomst-psa/",
@@ -23545,7 +23554,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -23594,7 +23603,7 @@
         "2026-06-29"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -23655,7 +23664,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -23679,7 +23688,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -23698,7 +23707,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -24728,7 +24737,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -24746,7 +24755,7 @@
         "2026-06-01"
       ],
       "status": "robots_disallowed",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -24841,21 +24850,22 @@
       "legal_checked_on": [
         "2026-06-01"
       ],
-      "status": "unavailable",
+      "status": "captured",
       "final_url": "https://www.kazi.go.tz/",
-      "body_sha256": "ceba3fbdabfd9efc20daa9d8817821b0543d2ae64a79054d7aef65e533783733",
+      "body_sha256": "c9090e24285ac143ef216b5ff6d1b1b1f5c2a62f5387399a7e1f506b9edb5a32",
       "content_type": "text/html",
-      "bytes": 116038,
+      "bytes": 119529,
       "condition_candidates": [],
       "discovery_links": [
         "https://www.kazi.go.tz/uploads/documents/en-1599782489-Tanzania Investment Act 1997 .pdf"
       ],
-      "semantic_sha256": "e143a458ca5d764ed08a3fb7d1d98acf5859abd4d86e36c5b2fad00918fa9d63",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "semantic_sha256": "e45c29abd507a87395b1615a76d830c30449606fc6f5b71f01dcadef1c969d30",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
-      "last_success_at": "2026-10-27T09:13:47.116395Z",
+      "last_success_at": "2026-11-29T13:33:10.407592Z",
       "review_reasons": [
+        "content_changed",
         "source_unavailable"
       ],
       "error": "RemoteDisconnected"
@@ -24900,7 +24910,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -24921,7 +24931,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -24972,7 +24982,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -24991,7 +25001,7 @@
       ],
       "status": "unavailable",
       "error": "ConnectionRefusedError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25010,7 +25020,7 @@
       ],
       "status": "unavailable",
       "error": "ConnectionRefusedError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25033,7 +25043,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25067,7 +25077,7 @@
         "https://voyage.gouv.tg/about"
       ],
       "semantic_sha256": "f49c8737d86455333a9f54f83561a42047c784178bebe2d947f9ae75462abb74",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -25102,7 +25112,7 @@
         "https://dgdn.gouv.tg/fr/titre-et-documents/visa"
       ],
       "semantic_sha256": "ff7c113e9e9e16325fd87a7946064c5d9d8142668898c6d642d2f0b33e17dcb8",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -25470,7 +25480,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25490,7 +25500,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25509,7 +25519,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25528,7 +25538,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25547,7 +25557,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25566,7 +25576,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25585,7 +25595,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -25673,7 +25683,7 @@
       ],
       "status": "http_error",
       "error": "redirect_limit",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -25860,7 +25870,7 @@
       ],
       "status": "unavailable",
       "error": "response_too_large",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -26509,7 +26519,7 @@
         "2026-09-10"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -27498,7 +27508,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "2c04fa8f0625e080e1244732ea91a6135f4f681d5b19e5de400a21b380e9fb7c",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -27521,7 +27531,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -27955,7 +27965,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -28769,7 +28779,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -28788,7 +28798,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -28807,7 +28817,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -28826,7 +28836,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -28845,7 +28855,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -29184,7 +29194,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -29203,7 +29213,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -29228,7 +29238,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -29247,7 +29257,7 @@
         "2026-06-01"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -30002,7 +30012,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30021,7 +30031,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30041,7 +30051,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30258,7 +30268,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "77e0bd001906498a33f0d0834cced2f4737aec39d4ad933a4a550bc2cc92ba51",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -30348,7 +30358,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30368,7 +30378,7 @@
       ],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30607,7 +30617,7 @@
       "legal_checked_on": [],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30865,7 +30875,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -30982,7 +30992,7 @@
         "https://www.gov.bw/immigration-and-civil-registration?field_theme_for_this_service_target_id=97"
       ],
       "semantic_sha256": "cb671950747c9f42601cf43c8076840dc998bbe4dcd24fca412b49aa91b2c7d4",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -31209,7 +31219,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -31377,7 +31387,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "9e638533d1fa546df51d145b228f6372450e012db419d869c560c0314620bb63",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -31432,7 +31442,7 @@
       "legal_checked_on": [],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -31486,7 +31496,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -31510,7 +31520,7 @@
       "legal_checked_on": [],
       "status": "robots_unavailable",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -31592,7 +31602,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -31873,7 +31883,7 @@
       "legal_checked_on": [],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -31969,7 +31979,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32022,7 +32032,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32075,7 +32085,7 @@
       "legal_checked_on": [],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32093,7 +32103,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32371,7 +32381,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "e6ce75aa7ae3cb397aa62a29b01ae258b6d816ec93d9b9e7354a81b73d4c168d",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -32442,7 +32452,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32467,7 +32477,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32631,7 +32641,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "369f160a44270d005cd84810b133b4eb516a5178107f53a3197d04a4eae1ccbe",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -32771,7 +32781,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -32791,7 +32801,7 @@
       "legal_checked_on": [],
       "status": "http_error",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -33108,7 +33118,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -33352,7 +33362,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -33555,7 +33565,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "challenge_or_empty",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -33586,7 +33596,7 @@
         "https://www.gov.me/en/article/borovinic-bojovic-visits-clinical-hospital-centre-kotor-significant-investments-in-infrastructure-and-medical-equipment"
       ],
       "semantic_sha256": "ad7d50a9b3e1c0f615fdff1cbba0c13cff2b855c66ae84fdec176314f8d57d9b",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -33881,7 +33891,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34015,7 +34025,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34037,7 +34047,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34059,7 +34069,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34145,7 +34155,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34234,7 +34244,7 @@
         "https://immigration.gov.ph/careers/"
       ],
       "semantic_sha256": "b06a8a814f08a308d8876e81d055be253500ff80444acd9acdaa672c9fc6874f",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -34358,7 +34368,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34378,7 +34388,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -34400,7 +34410,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34449,7 +34459,7 @@
       "legal_checked_on": [],
       "status": "http_error",
       "http_status": 403,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -34548,7 +34558,7 @@
         "https://www.migration.gov.rw/visa-on-arrival"
       ],
       "semantic_sha256": "ef7670f90d7ee0a84b53233c5df3f0eab19eeefb378ba2753a668a7941c9ee6e",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -34884,7 +34894,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -35133,7 +35143,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -35156,7 +35166,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -35189,7 +35199,7 @@
         "https://voyage.gouv.tg/myspace/travel?wish=visa"
       ],
       "semantic_sha256": "c7c461df6a30ed8b5a4f32ff53228fab1a9af77d5cfc240fbacec5eada7776ef",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -35446,7 +35456,7 @@
         "https://e-visa.gov.uz"
       ],
       "semantic_sha256": "81b4e2fa11329ad5bcded21429fabf04ee7a6872b3b57a6f8dfef561f7308d9a",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -35700,7 +35710,7 @@
       "legal_checked_on": [],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -35755,7 +35765,7 @@
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -36090,7 +36100,7 @@
         "https://www.turkiyetechvisa.gov.tr"
       ],
       "semantic_sha256": "00998ff4350d8e9761672d43c74467db8d8e89f466efe7c41730be4e31e66c54",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -36121,7 +36131,7 @@
         "https://www.turkiyetechvisa.gov.tr"
       ],
       "semantic_sha256": "d1145a9119a535c3f67498dc22c3c2875871045e3168a380dcea691af934482f",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -36269,7 +36279,7 @@
         "https://goturkiye.com/account/nomad/apply"
       ],
       "semantic_sha256": "557c87b114770debe1c0d5a028cc381d489f1919ac2f79ea7531da8b4d76a9a1",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -36327,7 +36337,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cbsa.gc.ca'. (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -36895,7 +36905,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.migraciones.gov.ar'. (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37281,7 +37291,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37306,7 +37316,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37342,7 +37352,7 @@
         "https://visa.vfsglobal.com/irn/en/aus/news/resume-notice"
       ],
       "semantic_sha256": "055201f46987fd1e82c2403439d4d4cf4a4e3d7194515727ec9f0a20855b1465",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -37364,7 +37374,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37382,7 +37392,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37400,7 +37410,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37418,7 +37428,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37436,7 +37446,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37457,7 +37467,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37475,7 +37485,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -37996,7 +38006,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -38021,7 +38031,7 @@
       ],
       "status": "unavailable",
       "error": "challenge_or_empty",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38042,7 +38052,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38061,7 +38071,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -38082,7 +38092,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38102,7 +38112,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38122,7 +38132,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38141,7 +38151,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -38193,22 +38203,22 @@
       "legal_checked_on": [
         "2026-10-15"
       ],
-      "status": "unavailable",
+      "status": "captured",
       "error": "TimeoutError",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "review_reasons": [
         "source_unavailable"
       ],
       "final_url": "https://www.exteriores.gob.es/Embajadas/teheran/es/Embajada/Paginas/Horarios%2C-Localizaci%C3%B3n-y-Contacto.aspx",
-      "body_sha256": "42264740cfc6798700a3d27156641eea219720bc694d7383920cec4c263c90fb",
+      "body_sha256": "39d47c7c9d7eb919deeca3d71b47d98d0ffafcbae70a2e9d068a34ee88ba9a74",
       "content_type": "text/html",
       "bytes": 46754,
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "e54bae142500fddf45ccb145629c1ad73999f8140eb389a1dc78defe14bfa588",
-      "last_success_at": "2026-10-28T10:40:01.956017Z"
+      "last_success_at": "2026-11-29T13:33:10.407592Z"
     },
     {
       "url": "https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/digital-nomad-faqs-english",
@@ -38226,7 +38236,7 @@
         "2026-10-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38255,7 +38265,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "5484331cd416b06648dd16fd64e35f0b4a72b153f5cf7ae42b165f44b6fd09c2",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
@@ -38277,7 +38287,7 @@
         "2026-10-15"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38297,7 +38307,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38485,7 +38495,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38532,9 +38542,9 @@
       "legal_checked_on": [
         "2026-10-24"
       ],
-      "status": "unavailable",
+      "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -38579,7 +38589,7 @@
         "2026-10-24"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38622,7 +38632,7 @@
       "legal_checked_on": [
         "2026-10-24"
       ],
-      "status": "unavailable",
+      "status": "http_error",
       "final_url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-working-in-the-uae/employment-of-expatriates-in-privately-held-companies",
       "body_sha256": "ed0dbb06961618b6377d72236b8150bb7a90ed1128ae2f7a06cdd1fc75f4c11b",
       "content_type": "text/html",
@@ -38636,14 +38646,15 @@
         "https://www.mohre.gov.ae/en/our-services/issue-new-work-permit.aspx"
       ],
       "semantic_sha256": "edfdd8f3d23be93b47fea42dd120cf83f427da065bc4096392fd403c740ae613",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-27T09:13:47.116395Z",
       "review_reasons": [
         "source_unavailable"
       ],
-      "error": "TimeoutError"
+      "error": "TimeoutError",
+      "http_status": 404
     },
     {
       "url": "https://immi.homeaffairs.gov.au/Visa-subsite/Pages/work/189-skilled-independent-points-tested.aspx",
@@ -38659,7 +38670,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38678,7 +38689,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -38731,7 +38742,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39344,7 +39355,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39478,7 +39489,7 @@
       ],
       "status": "robots_unavailable",
       "error": "OSError",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39497,7 +39508,7 @@
       ],
       "status": "unavailable",
       "error": "redirect_requires_review",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39679,7 +39690,7 @@
       ],
       "status": "http_error",
       "http_status": 404,
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
@@ -39699,7 +39710,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39747,7 +39758,7 @@
       ],
       "status": "unavailable",
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39766,7 +39777,7 @@
       ],
       "status": "unavailable",
       "error": "challenge_or_empty",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -39785,7 +39796,7 @@
       ],
       "status": "unavailable",
       "error": "challenge_or_empty",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -41693,7 +41704,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "6cd932fd689bb804b4ff24b34c6132adbab06f1bbeb289d69ef33ca1eb63ec85",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -41728,7 +41739,7 @@
         "https://www.gov.br/pf/pt-br/assuntos/imigracao/pt/nacionalidade/objetivo/servico/duvidas-frequentes/autorizacao-de-residencia-e-registro-nacional-migratorio-rnm/como-devo-comprovar-renda-ou"
       ],
       "semantic_sha256": "10bcf90f39998687a075634c687e81d1210d03acb8357dd504be59794eebd97e",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -41763,7 +41774,7 @@
         "https://www.gov.br/pt-br/servicos/obter-autorizacao-de-residencia-para-fins-laborais-a-imigrantes"
       ],
       "semantic_sha256": "9c6bb89775cbc50c8585b0f54b702880cd51b0a3e35b201e0727fa6d39bc46d6",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -42294,7 +42305,7 @@
       "discovery_links": [],
       "semantic_sha256": "cd7582bbfd097b263f3cfc4f371f087fdaa170dc4a6611b36eaaf3265470fb18",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -42315,7 +42326,7 @@
       "legal_checked_on": [
         "2026-10-27"
       ],
-      "status": "unavailable",
+      "status": "captured",
       "final_url": "https://evisa.gov.ph/page/policy",
       "body_sha256": "2e634d9cb58fb629cf41c2e96d5ce1bed7b585836d21c84bb50753dfb2347474",
       "content_type": "text/html",
@@ -42335,10 +42346,10 @@
         "https://evisa.gov.ph/page/policy?l1=Non-Immigrant Visas&l2=Visa-Required Nationals"
       ],
       "semantic_sha256": "d9d0733074eea937966f792730375554538c3dfb7f1d8bfa693684bf8e7fe433",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
-      "last_success_at": "2026-10-28T09:11:39.351516Z",
+      "last_success_at": "2026-11-29T13:33:10.407592Z",
       "review_reasons": [
         "source_unavailable"
       ],
@@ -42372,7 +42383,7 @@
         "https://www.twitter.com/officialbureauofimmigration"
       ],
       "semantic_sha256": "07840b9c9613361608bccdade3dca87fa5a5e08d8d2f3b822e044fcba55e6d42",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -42402,7 +42413,7 @@
       "discovery_links": [],
       "semantic_sha256": "bee952beacfe9c8518cd5234463313e6c23714586ddf062d4082004f296ea76a",
       "extraction_state": "pdf_requires_review",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -42431,7 +42442,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "b8cf30c00afe30a65c4347e6d6989a5d2964d691eb60ea270a7de433c239b4ba",
-      "last_attempt_at": "2026-11-27T13:59:19.308829Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-10-28T09:11:39.351516Z",
@@ -42649,7 +42660,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -42667,7 +42678,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -42685,7 +42696,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -42703,7 +42714,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -42787,7 +42798,7 @@
         "2026-10-26"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -43059,7 +43070,7 @@
       ],
       "status": "unavailable",
       "error": "unexpected_compression",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -43607,7 +43618,7 @@
       ],
       "status": "unavailable",
       "error": "'ascii' codec can't encode characters in position 34-36: ordinal not in range(128)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -43626,7 +43637,7 @@
       ],
       "status": "unavailable",
       "error": "'ascii' codec can't encode characters in position 15-16: ordinal not in range(128)",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -44158,7 +44169,7 @@
       ],
       "status": "unavailable",
       "error": "challenge_or_empty",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -44424,7 +44435,7 @@
         "2026-10-28"
       ],
       "status": "robots_unavailable",
-      "last_attempt_at": "2026-11-28T13:14:44.266977Z",
+      "last_attempt_at": "2026-11-29T13:33:10.407592Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": []
@@ -45071,6 +45082,6 @@
       "last_success_at": "2026-11-27T13:59:19.308829Z"
     }
   ],
-  "attempted_sources": 366,
+  "attempted_sources": 365,
   "publish_required": true
 }
