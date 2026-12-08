@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:42:44.019852Z",
-  "next_due_at": "2026-12-08T11:22:41.914983Z",
+  "generated_at": "2026-12-08T15:40:59.742170Z",
+  "next_due_at": "2026-12-08T15:42:44.019852Z",
   "interval_days": 30,
   "complete_global_conditions": false,
   "legal_reviews_renewed": 0,
@@ -48,6 +48,7 @@
     "bd:visa-on-arrival",
     "bd:work-permit-employment-visa",
     "be:single-permit",
+    "bf:online-entry-visa",
     "bm:economic-investment-and-residential-certificate",
     "bm:global-new-business-fintech-family-office-work-permits",
     "bm:short-term-and-periodic-work-permits",
@@ -422,9 +423,9 @@
   ],
   "coverage": {
     "planned": 1332,
-    "captured": 984,
-    "unavailable": 348,
-    "review_required": 338,
+    "captured": 983,
+    "unavailable": 349,
+    "review_required": 339,
     "unreviewed_authority": 980
   }
 }

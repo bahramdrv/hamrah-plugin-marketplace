@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:42:44.019852Z",
-  "next_due_at": "2026-12-08T11:22:41.914983Z",
+  "generated_at": "2026-12-08T15:40:59.742170Z",
+  "next_due_at": "2026-12-08T15:42:44.019852Z",
   "sources": [
     {
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
@@ -29925,12 +29925,14 @@
       "legal_checked_on": [
         "2026-06-29"
       ],
-      "status": "captured",
+      "status": "robots_unavailable",
       "error": "ConnectionRefusedError",
-      "last_attempt_at": "2026-11-08T11:22:41.914983Z",
-      "review_required": false,
+      "last_attempt_at": "2026-12-08T15:40:59.742170Z",
+      "review_required": true,
       "legal_reviews_renewed": 0,
-      "review_reasons": [],
+      "review_reasons": [
+        "source_unavailable"
+      ],
       "final_url": "https://www.securite.gov.bf/default-title?cHash=85fb96cdb6c4f1c58714838f68a58344&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=500",
       "body_sha256": "f9d32014549b13ef17529b3e92a8110f98ed05d4e436d169ae8ad7b2157dccb9",
       "content_type": "text/html",
@@ -45174,6 +45176,6 @@
       "last_success_at": "2026-11-27T13:59:19.308829Z"
     }
   ],
-  "attempted_sources": 349,
+  "attempted_sources": 1,
   "publish_required": true
 }
