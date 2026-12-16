@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:31:40.385649Z",
-  "next_due_at": "2026-12-16T12:54:46.364408Z",
+  "generated_at": "2026-12-16T15:28:53.280042Z",
+  "next_due_at": "2026-12-17T00:31:40.385649Z",
   "sources": [
     {
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
@@ -12531,11 +12531,13 @@
       "legal_checked_on": [
         "2026-06-01"
       ],
-      "status": "captured",
-      "last_attempt_at": "2026-11-16T12:54:46.364408Z",
-      "review_required": false,
+      "status": "unavailable",
+      "last_attempt_at": "2026-12-16T15:28:53.280042Z",
+      "review_required": true,
       "legal_reviews_renewed": 0,
-      "review_reasons": [],
+      "review_reasons": [
+        "source_unavailable"
+      ],
       "final_url": "https://www.imigrasi.go.id/",
       "body_sha256": "a15c75f0d911d21a3f7d43e8de5114ec4e650c1dea6d1105b43076845877a9b5",
       "content_type": "text/html",
@@ -12551,7 +12553,8 @@
         "https://evisa.imigrasi.go.id/web/application_bvk"
       ],
       "semantic_sha256": "5fa835c404677d739b32730ee7f31d1c640af1c7f7e32cb0775e48b706334cdf",
-      "last_success_at": "2026-11-16T12:54:46.364408Z"
+      "last_success_at": "2026-11-16T12:54:46.364408Z",
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
     },
     {
       "url": "https://www.imigrasi.go.id/wna/permohonan-visa-republik-indonesia?golden_visa=1",
@@ -12565,11 +12568,13 @@
       "legal_checked_on": [
         "2026-06-01"
       ],
-      "status": "captured",
-      "last_attempt_at": "2026-11-16T12:54:46.364408Z",
-      "review_required": false,
+      "status": "unavailable",
+      "last_attempt_at": "2026-12-16T15:28:53.280042Z",
+      "review_required": true,
       "legal_reviews_renewed": 0,
-      "review_reasons": [],
+      "review_reasons": [
+        "source_unavailable"
+      ],
       "final_url": "https://www.imigrasi.go.id/wna/permohonan-visa-republik-indonesia?golden_visa=1",
       "body_sha256": "fe1b505c6ad5403a3823bb7ca872b785b84b1757a88ae5e575a9238f533254e5",
       "content_type": "text/html",
@@ -12608,7 +12613,8 @@
         "https://api.whatsapp.com/send?text=http%3A%2F%2Fwww.imigrasi.go.id%2Fwna%2Fpermohonan-visa-republik-indonesia%3Fgolden_visa%3D1"
       ],
       "semantic_sha256": "da37651b73e94fc9acfad85a2863a1225d3605c2b4373ccf19aff6fc2cc9e7ef",
-      "last_success_at": "2026-11-16T12:54:46.364408Z"
+      "last_success_at": "2026-11-16T12:54:46.364408Z",
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
     },
     {
       "url": "https://evisa.imigrasi.go.id/front/faq/b6469147-09ae-44c0-878e-74e2c4c2c14e",
@@ -12623,18 +12629,18 @@
         "2026-06-01"
       ],
       "status": "captured",
-      "last_attempt_at": "2026-11-16T12:54:46.364408Z",
+      "last_attempt_at": "2026-12-16T15:28:53.280042Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
       "final_url": "https://evisa.imigrasi.go.id/front/faq/b6469147-09ae-44c0-878e-74e2c4c2c14e",
-      "body_sha256": "b5e9ca2af365f769186e01b9cdcac7ffa07d6936471162cc9835728a726284ce",
+      "body_sha256": "055ef13a053193658beec490d578092b6807106e2dcba1a16884c879cae54575",
       "content_type": "text/html",
       "bytes": 40534,
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "8873d408b8422924303de6e8829af4d979494dbd7c069c2c562db791aef8ef96",
-      "last_success_at": "2026-11-16T12:54:46.364408Z"
+      "last_success_at": "2026-12-16T15:28:53.280042Z"
     },
     {
       "url": "https://island.is/en/permit-based-on-work",
@@ -45183,6 +45189,6 @@
       "last_success_at": "2026-11-27T13:59:19.308829Z"
     }
   ],
-  "attempted_sources": 340,
+  "attempted_sources": 3,
   "publish_required": true
 }

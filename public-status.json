@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:31:40.385649Z",
-  "next_due_at": "2026-12-16T12:54:46.364408Z",
+  "generated_at": "2026-12-16T15:28:53.280042Z",
+  "next_due_at": "2026-12-17T00:31:40.385649Z",
   "interval_days": 30,
   "complete_global_conditions": false,
   "legal_reviews_renewed": 0,
@@ -164,6 +164,13 @@
     "hu:permanent-residence",
     "hu:study-residence",
     "hu:white-card-nomad",
+    "id:family-kitas",
+    "id:golden-visa",
+    "id:investor-kitas",
+    "id:kitap-permanent-stay",
+    "id:second-home-visa",
+    "id:student-kitas",
+    "id:work-kitas",
     "ie:iip-closed",
     "ie:join-family-of-irish-national",
     "ie:stamp-4",
@@ -423,9 +430,9 @@
   ],
   "coverage": {
     "planned": 1332,
-    "captured": 992,
-    "unavailable": 340,
-    "review_required": 339,
+    "captured": 990,
+    "unavailable": 342,
+    "review_required": 341,
     "unreviewed_authority": 980
   }
 }
