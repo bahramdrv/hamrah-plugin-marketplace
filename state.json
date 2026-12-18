@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T11:04:10.158959Z",
-  "next_due_at": "2026-12-17T15:28:53.280042Z",
+  "generated_at": "2026-12-18T10:38:52.466267Z",
+  "next_due_at": "2026-12-18T11:04:10.158959Z",
   "sources": [
     {
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
@@ -12533,7 +12533,7 @@
         "2026-06-01"
       ],
       "status": "unavailable",
-      "last_attempt_at": "2026-12-16T15:28:53.280042Z",
+      "last_attempt_at": "2026-12-18T10:38:52.466267Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "review_reasons": [
@@ -12570,7 +12570,7 @@
         "2026-06-01"
       ],
       "status": "unavailable",
-      "last_attempt_at": "2026-12-16T15:28:53.280042Z",
+      "last_attempt_at": "2026-12-18T10:38:52.466267Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "review_reasons": [
@@ -45193,6 +45193,6 @@
       "last_success_at": "2026-11-27T13:59:19.308829Z"
     }
   ],
-  "attempted_sources": 340,
+  "attempted_sources": 2,
   "publish_required": true
 }
