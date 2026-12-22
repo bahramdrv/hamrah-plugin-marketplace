@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T11:59:25.847625Z",
-  "next_due_at": "2026-12-21T12:47:43.737609Z",
+  "generated_at": "2026-12-22T11:47:04.944339Z",
+  "next_due_at": "2026-12-22T11:59:25.847625Z",
   "sources": [
     {
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
@@ -1123,18 +1123,18 @@
       ],
       "status": "captured",
       "error": "ConnectionResetError",
-      "last_attempt_at": "2026-11-21T12:47:43.737609Z",
+      "last_attempt_at": "2026-12-22T11:47:04.944339Z",
       "review_required": false,
       "legal_reviews_renewed": 0,
       "review_reasons": [],
       "final_url": "https://migration.gov.az/en/page/73",
-      "body_sha256": "84687f873fd6d1bb6da2ca6657cb5f1c58c8d1e793082afbf23ee15076a78863",
+      "body_sha256": "20d239d8b9e66396b9881f599b6f5e4d2c621b46cb8ccd234d6f8c4bc9fec10b",
       "content_type": "text/html",
       "bytes": 208970,
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "69c734c5d75492b376d35a0dfebf602826ab5e130d3ac8ad435e20b5a56a4dec",
-      "last_success_at": "2026-11-21T12:47:43.737609Z"
+      "last_success_at": "2026-12-22T11:47:04.944339Z"
     },
     {
       "url": "https://www.govern.ad/ca/tematiques/immigracio/residencia-i-treball/residencia-i-treball-autoritzacio-inicial",
@@ -45289,6 +45289,6 @@
       "last_success_at": "2026-11-27T13:59:19.308829Z"
     }
   ],
-  "attempted_sources": 344,
+  "attempted_sources": 1,
   "publish_required": true
 }
