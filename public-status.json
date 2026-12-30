@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T13:23:47.764250Z",
-  "next_due_at": "2026-12-29T13:23:47.764250Z",
+  "generated_at": "2026-12-30T11:59:30.207563Z",
+  "next_due_at": "2026-12-30T15:44:22.844180Z",
   "interval_days": 30,
   "complete_global_conditions": false,
   "legal_reviews_renewed": 0,
@@ -454,6 +454,9 @@
     "sr:entry-fee-visa-free-tourism-family",
     "sr:foreign-worker-one-stop-unit",
     "sr:psa-document",
+    "sr:residence-permit-extension",
+    "sr:residence-permit-other-foreigners",
+    "sr:surinamese-origin-residence",
     "st:evisast-entry-visa",
     "st:residence-fixation-company-business",
     "st:residence-fixation-family",
@@ -549,9 +552,9 @@
   ],
   "coverage": {
     "planned": 1332,
-    "captured": 940,
-    "unavailable": 392,
-    "review_required": 469,
+    "captured": 945,
+    "unavailable": 387,
+    "review_required": 470,
     "unreviewed_authority": 980
   }
 }
