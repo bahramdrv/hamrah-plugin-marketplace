@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:56:57.484051Z",
-  "next_due_at": "2027-01-02T03:59:16.798424Z",
+  "generated_at": "2027-01-02T11:36:51.624006Z",
+  "next_due_at": "2027-01-02T12:56:57.484051Z",
   "sources": [
     {
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
@@ -28016,7 +28016,7 @@
       "legal_checked_on": [
         "2026-06-01"
       ],
-      "status": "captured",
+      "status": "unavailable",
       "final_url": "https://my.gov.uz/en",
       "body_sha256": "8e48599da803935c0657a13e2066235629cf9080079d416e6fadd7d810c99ec0",
       "content_type": "text/html",
@@ -28024,7 +28024,7 @@
       "condition_candidates": [],
       "discovery_links": [],
       "semantic_sha256": "ceaf9fa0b2538e854f81535786e16738db0135e36c58a0f22f4e7832e589463f",
-      "last_attempt_at": "2026-12-03T03:59:16.798424Z",
+      "last_attempt_at": "2027-01-02T11:36:51.624006Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-12-03T03:59:16.798424Z",
@@ -34125,16 +34125,16 @@
       "legal_checked_on": [],
       "status": "captured",
       "final_url": "https://www.gov.me/en",
-      "body_sha256": "56fcc4c9c52ecb5645140391ed9e2e1ea5f2623157544112dfc7d043e847dab6",
+      "body_sha256": "a83d0696fda3a4c5703ff0e24122892f86249b9e3a24215803b53312502b98eb",
       "content_type": "text/html",
-      "bytes": 599816,
+      "bytes": 603406,
       "condition_candidates": [],
       "discovery_links": [],
-      "semantic_sha256": "8ce559177b0ada4352a878e53da8bc5efc61c8951d8decd4a3582f7b2b385856",
-      "last_attempt_at": "2026-12-03T03:59:16.798424Z",
+      "semantic_sha256": "ec72b33ea5d97042b33f79bf9a42c80201c7657cf09a676ba7ad9bf22a6b04fe",
+      "last_attempt_at": "2027-01-02T11:36:51.624006Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
-      "last_success_at": "2026-12-03T03:59:16.798424Z",
+      "last_success_at": "2027-01-02T11:36:51.624006Z",
       "review_reasons": [
         "content_changed",
         "source_unavailable"
@@ -35988,7 +35988,7 @@
       ],
       "authority": "atlas_link_unreviewed",
       "legal_checked_on": [],
-      "status": "captured",
+      "status": "unavailable",
       "final_url": "https://my.gov.uz/en/for-foreigners",
       "body_sha256": "5423a753575371a59071562f7fa4d5171d4639ed98ee5abf5058182eb1dbe728",
       "content_type": "text/html",
@@ -35998,7 +35998,7 @@
         "https://e-visa.gov.uz"
       ],
       "semantic_sha256": "dc4e80ae6a3bd0360c17b0f6f79aaff06c4e67a875d706de2860f9c2aa47d580",
-      "last_attempt_at": "2026-12-03T03:59:16.798424Z",
+      "last_attempt_at": "2027-01-02T11:36:51.624006Z",
       "review_required": true,
       "legal_reviews_renewed": 0,
       "last_success_at": "2026-12-03T03:59:16.798424Z",
@@ -45776,6 +45776,6 @@
       "last_success_at": "2026-12-28T13:23:47.764250Z"
     }
   ],
-  "attempted_sources": 391,
+  "attempted_sources": 3,
   "publish_required": true
 }
